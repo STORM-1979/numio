@@ -838,7 +838,7 @@ ul {
   width: 100%;
   z-index: 2;
   text-align: center;
-  font-size: 22vw;
+  font-size: min(22vw, 280px); /* capped: the banner is 500px tall, on wide screens the wordmark grew over the heading */
   line-height: 0.8;
   font-weight: 700;
   letter-spacing: -0.04em;
